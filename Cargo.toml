@@ -1,0 +1,12 @@
+[package]
+name = "hypermake"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "hypermake"
+path = "src/bin/hypermake.rs"
+
+[dependencies]
+setsum = "0.7.0"
+shvar = { path = "../blue/shvar", version = "0.8.0" }
